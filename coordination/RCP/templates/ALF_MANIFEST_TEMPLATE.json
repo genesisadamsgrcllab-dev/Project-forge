@@ -30,22 +30,9 @@
     "added": [],
     "modified": [],
     "deleted": [],
-    "renamed": [
-      {
-        "from": "<OLD-REPOSITORY-RELATIVE-PATH>",
-        "to": "<NEW-REPOSITORY-RELATIVE-PATH>"
-      }
-    ]
+    "renamed": []
   },
-  "payload_files": [
-    {
-      "repository_path": "<REPOSITORY-RELATIVE-PATH>",
-      "package_path": "payload/repo/<REPOSITORY-RELATIVE-PATH>",
-      "change_type": "added",
-      "size_bytes": 0,
-      "sha256": "<64-CHARACTER-LOWERCASE-HEX-SHA256>"
-    }
-  ],
+  "payload_files": [],
   "dependencies": {
     "added": [],
     "removed": [],
@@ -53,21 +40,8 @@
   },
   "tests": {
     "environment": "<OS-VERSION-AND-RELEVANT-RUNTIME>",
-    "executed": [
-      {
-        "name": "<TEST-NAME>",
-        "command": "<EXACT-COMMAND>",
-        "status": "NOT RUN",
-        "result_summary": "<ACTUAL-RESULT-OR-REASON-NOT-RUN>",
-        "evidence_paths": []
-      }
-    ],
-    "not_executed": [
-      {
-        "name": "<TEST-OR-CHECK>",
-        "reason": "<WHY-IT-WAS-NOT-RUN>"
-      }
-    ]
+    "executed": [],
+    "not_executed": []
   },
   "limitations": [],
   "security_declaration": {
