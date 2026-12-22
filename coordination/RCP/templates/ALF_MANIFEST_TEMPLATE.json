@@ -1,0 +1,79 @@
+{
+  "alf_schema_version": "1.0",
+  "package_version": "v1",
+  "delivery_id": "ALF-<TASK-ID>-<AGENT-ID>-v1",
+  "delivery_kind": "repository_changes",
+  "created_at_utc": "YYYY-MM-DDTHH:MM:SSZ",
+  "task": {
+    "id": "<TASK-ID>",
+    "title": "<TASK-TITLE>",
+    "repository": "genesisadamsgrcllab-dev/Project-forge",
+    "scope_summary": "<SHORT-SUMMARY>"
+  },
+  "agent": {
+    "id": "<AGENT-ID>",
+    "display_name": "<AGENT-NAME>",
+    "environment": "<MODEL-AND-TOOLS-OR-EXECUTION-ENVIRONMENT>"
+  },
+  "baseline": {
+    "branch": "<REFERENCE-BRANCH>",
+    "commit_sha": "<FULL-40-CHARACTER-SHA>"
+  },
+  "source_control": {
+    "mode": "zip_handoff",
+    "source_branch": null,
+    "source_commit_sha": null,
+    "pull_request_url": null
+  },
+  "supersedes_delivery_id": null,
+  "changes": {
+    "added": [],
+    "modified": [],
+    "deleted": [],
+    "renamed": [
+      {
+        "from": "<OLD-REPOSITORY-RELATIVE-PATH>",
+        "to": "<NEW-REPOSITORY-RELATIVE-PATH>"
+      }
+    ]
+  },
+  "payload_files": [
+    {
+      "repository_path": "<REPOSITORY-RELATIVE-PATH>",
+      "package_path": "payload/repo/<REPOSITORY-RELATIVE-PATH>",
+      "change_type": "added",
+      "size_bytes": 0,
+      "sha256": "<64-CHARACTER-LOWERCASE-HEX-SHA256>"
+    }
+  ],
+  "dependencies": {
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "tests": {
+    "environment": "<OS-VERSION-AND-RELEVANT-RUNTIME>",
+    "executed": [
+      {
+        "name": "<TEST-NAME>",
+        "command": "<EXACT-COMMAND>",
+        "status": "NOT RUN",
+        "result_summary": "<ACTUAL-RESULT-OR-REASON-NOT-RUN>",
+        "evidence_paths": []
+      }
+    ],
+    "not_executed": [
+      {
+        "name": "<TEST-OR-CHECK>",
+        "reason": "<WHY-IT-WAS-NOT-RUN>"
+      }
+    ]
+  },
+  "limitations": [],
+  "security_declaration": {
+    "contains_secrets": false,
+    "contains_private_user_data": false,
+    "contains_unrelated_repository_files": false,
+    "notes": "<DECLARATION-OR-RELEVANT-EXCEPTION>"
+  }
+}
