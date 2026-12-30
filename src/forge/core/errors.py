@@ -17,3 +17,11 @@ class ModuleError(ForgeError):
 
 class StorageError(ForgeError):
     code = "forge.storage"
+
+
+class PermissionDenied(ForgeError):
+    code = "forge.permission"
+
+
+class SecretError(ForgeError):
+    code = "forge.secret"
