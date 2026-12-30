@@ -1,7 +1,7 @@
 # ADR-0003: Ports and adapters inside a modular monolith
 
 **Date:** 2026-12-30
-**Status:** proposed
+**Status:** accepted
 
 ## Context
 
