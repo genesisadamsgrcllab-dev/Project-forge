@@ -3,7 +3,7 @@ from contextlib import closing
 import pytest
 
 from forge.core.errors import StorageError
-from forge.storage.database import backup, connect, migrate, restore, schema_version
+from forge.storage.database import MIGRATIONS, backup, connect, migrate, restore, schema_version
 
 
 @pytest.fixture
@@ -15,7 +15,7 @@ def db(tmp_path):
 
 def test_migration_is_repeatable(db):
     migrate(db)
-    assert schema_version(db) == 1
+    assert schema_version(db) == len(MIGRATIONS)
 
 
 def test_failed_migration_is_rolled_back(tmp_path):

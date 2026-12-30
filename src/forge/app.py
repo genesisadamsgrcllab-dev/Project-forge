@@ -9,6 +9,7 @@ from forge.core.config import Settings, load_settings
 from forge.core.errors import ForgeError
 from forge.core.logs import configure_logging
 from forge.core.registry import ModuleRegistry
+from forge.security.module import SecurityModule
 from forge.storage.module import StorageModule
 
 log = logging.getLogger("forge.app")
@@ -17,7 +18,9 @@ log = logging.getLogger("forge.app")
 def build_registry(settings: Settings) -> ModuleRegistry:
     """Wire the application's modules. Business modules arrive in later lots."""
     registry = ModuleRegistry()
-    registry.register(StorageModule(settings.home))
+    storage = StorageModule(settings.home)
+    registry.register(storage)
+    registry.register(SecurityModule(storage))
     return registry
 
 
