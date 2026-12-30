@@ -4,7 +4,7 @@ I intend to build the whole platform, and I deliver it in lots. Dates are not co
 
 | Lot | Content | Exit criteria | Status |
 |---|---|---|---|
-| 0. Reconciliation | Audit, key decisions, this plan | Contradictions recorded and resolved or listed as open | In review |
+| 0. Reconciliation | Audit, key decisions, this plan | Contradictions recorded and resolved or listed as open | Completed |
 | 1. Architecture and contracts | Module boundaries, contracts, ADRs, user journeys, data model, threat model | Every domain has an owner module and a documented interface | Planned |
 | 2. Executable foundations | Bootstrap, module registry, configuration, errors, logging, tests, CI | The application core starts and its tests pass | Planned |
 | 3. Data and security | SQLite, migrations, permissions, secrets, backup and restore | Restore and migration tests pass | Planned |

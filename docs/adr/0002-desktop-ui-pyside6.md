@@ -1,6 +1,6 @@
 # ADR-0002: PySide6 for the desktop interface
 
-**Status:** accepted once I merge this change.
+**Status:** accepted.
 
 ## Context
 
