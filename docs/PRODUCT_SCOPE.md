@@ -70,7 +70,7 @@ The current development target is a Windows 11 computer with an Intel Core i3 an
 
 ## Decisions still open
 
-The UI framework, packaging strategy, storage schema, Git integration approach and first supported workflow must be evaluated before implementation. PySide6 and SQLite are candidates, not settled commitments.
+The packaging strategy, storage schema, Git integration approach and first supported workflow must be evaluated before implementation. PySide6 is chosen for the UI ([ADR-0002](adr/0002-desktop-ui-pyside6.md)); SQLite remains a candidate.
 
 ## Relationship to other documents
 
