@@ -13,3 +13,7 @@ class ConfigError(ForgeError):
 
 class ModuleError(ForgeError):
     code = "forge.module"
+
+
+class StorageError(ForgeError):
+    code = "forge.storage"
