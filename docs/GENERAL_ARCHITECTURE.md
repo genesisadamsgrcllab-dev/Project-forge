@@ -177,7 +177,9 @@ Avoid a shared “god” package: modules should own their behavior and expose n
 
 ## 14. Technology status
 
-**Candidates, not final commitments:** Python; PySide6 or another evaluated lightweight desktop UI; SQLite; Markdown/filesystem; Git CLI adapter; Python logging; QScintilla or another editor component. Compare RAM use, offline install size, Windows compatibility, licensing, maintenance and accessibility on the target PC before locking dependencies.
+**Chosen:** Python and PySide6 ([ADR-0002](adr/0002-desktop-ui-pyside6.md)).
+
+**Candidates, not final commitments:** SQLite; Markdown/filesystem; Git CLI adapter; Python logging; QScintilla or another editor component. Compare RAM use, offline install size, Windows compatibility, licensing, maintenance and accessibility on the target PC before locking dependencies.
 
 ## 15. MVP boundary and delivery sequence
 

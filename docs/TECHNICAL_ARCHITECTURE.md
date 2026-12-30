@@ -19,7 +19,7 @@ Start as a **modular monolith**: one desktop application, internally separated i
 
 Candidate stack (not yet locked):
 - Python for application logic.
-- A lightweight desktop UI framework; PySide6 is a candidate to evaluate.
+- PySide6 for the desktop interface ([ADR-0002](adr/0002-desktop-ui-pyside6.md)).
 - SQLite for structured local metadata.
 - Markdown and ordinary files for human-readable project notes.
 - Git CLI integration, invoked explicitly and safely.
@@ -219,7 +219,6 @@ This validates the UI, application layer, domain model, filesystem and persisten
 
 ## 13. Decisions to validate before implementation
 
-- PySide6 versus a smaller UI option
 - SQLite versus filesystem-only metadata for the earliest prototype
 - Portable folder layout and backup format
 - Whether Git is detected through the installed CLI or a library

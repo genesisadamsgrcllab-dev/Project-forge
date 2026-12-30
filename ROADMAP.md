@@ -1,43 +1,18 @@
 # Project Forge Roadmap
 
-This roadmap is deliberately staged. Dates are not commitments; each phase advances only after its exit criteria are met.
+I intend to build the whole platform, and I deliver it in lots. Dates are not commitments. A lot is complete only when its exit criteria are verified.
 
-## M0 — Foundations
-- [x] Repository identity and README
-- [x] License file present (review its suitability before distribution)
-- [ ] Charter, contribution and security guidance
-- [ ] Record hardware constraints and project goals
-- [ ] Compare candidate stacks and choose based on offline support, footprint and maintainability
-- [ ] Define MVP acceptance criteria
+| Lot | Content | Exit criteria | Status |
+|---|---|---|---|
+| 0. Reconciliation | Audit, key decisions, this plan | Contradictions recorded and resolved or listed as open | In review |
+| 1. Architecture and contracts | Module boundaries, contracts, ADRs, user journeys, data model, threat model | Every domain has an owner module and a documented interface | Planned |
+| 2. Executable foundations | Bootstrap, module registry, configuration, errors, logging, tests, CI | The application core starts and its tests pass | Planned |
+| 3. Data and security | SQLite, migrations, permissions, secrets, backup and restore | Restore and migration tests pass | Planned |
+| 4. Desktop and workspaces | PySide6 shell, navigation, settings, projects, notes, milestones, safe Git, accessibility | I can create, close and reopen a project offline on Windows | Planned |
+| 5. FDKA | Documents, history, sources, knowledge graph, search, import and export | Documents survive editing, versioning and export tests | Planned |
+| 6. Engineering and Research | BUILD, LAB, LEARN, experiments, learning progress, robotics and embedded workbench | Each workflow is usable and tested end to end | Planned |
+| 7. AI, agents and automation | Optional providers, tool permissions, MCP, bounded automation | Forge remains usable without AI; actions are permissioned and logged | Planned |
+| 8. Ecosystem and collaboration | Extensions, sharing, collaboration, ALF validator | Security review completed; nothing executes automatically | Planned |
+| 9. Qualification and distribution | Performance, packaging, updates, user documentation | Offline install verified on the target machine | Planned |
 
-**Exit:** decisions are documented and the first scope is small enough to build and test.
-
-## M1 — Architecture and experience
-- [ ] Architecture decision records (ADRs)
-- [ ] Information architecture and core user journeys
-- [ ] Design tokens, typography and vector-icon rules
-- [ ] Data model, backup and migration strategy
-- [ ] Accessibility and keyboard navigation baseline
-
-## M2 — Minimal application shell
-- [ ] Launchable desktop shell
-- [ ] Navigation and settings
-- [ ] Local persistence
-- [ ] Diagnostics and readable logs
-- [ ] Automated smoke tests and packaging notes
-
-## M3 — Useful workflows
-- [ ] Workspaces and project notes
-- [ ] Milestones and task tracking
-- [ ] Safe, explicit Git operations
-- [ ] Export and backup/restore
-
-## Later exploration
-- Learning challenges and progress tracking
-- Reviewed extension model
-- Collaboration and sharing
-- Research utilities
-- Coding assistance
-- Robotics and embedded-system workbench
-
-Each later capability requires a separate scope and risk review. No feature should be marked complete until it is implemented and verified.
+Payments, competitions and hosted services need their own feasibility, safety and governance review before I schedule them. Satellite flight control and safety-critical systems remain out of scope.
