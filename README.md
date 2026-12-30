@@ -1,43 +1,53 @@
-
 # Project Forge
 
 **Beyond the Known.**
 
 > Keep learning. Keep building. Keep beauty beyond what is known.
 
-Project Forge is a personal laboratory platform for learning, research,
-software engineering and practical experimentation.
+Project Forge is my offline-first desktop platform for software engineering, research, learning and practical experimentation. I am building it to be modular and light enough for modest hardware.
 
-## Vision
+## Status
 
-Build a modular, lightweight and offline-first environment that supports
-technical learning, experimentation and long-term research.
+**Foundation stage.** This repository currently holds governance, architecture and planning documents. There is no runnable application yet.
 
-## Planned Areas
+## Planned areas
 
-- BUILD — Software engineering
-- LAB — Practical experiments
-- LEARN — Learning and challenges
-- RESEARCH — Exploration and documentation
-- COLLABORATE — Teamwork
-- EXTENSIONS — Modular capabilities
+| Area | Purpose |
+|---|---|
+| BUILD | Software engineering |
+| LAB | Practical experiments |
+| LEARN | Learning and challenges |
+| RESEARCH | Exploration and documentation |
+| COLLABORATE | Teamwork |
+| EXTENSIONS | Modular capabilities |
 
-These areas are planned concepts, not implemented features.
+These areas are planned, not implemented.
 
-## Project Status
+## Principles
 
-Early foundation stage.
+- **Offline-first:** core work should not depend on a network.
+- **Resource-aware:** my primary target is Windows 11 on an Intel Core i3 with 4 GB of RAM.
+- **Secure by default:** nothing downloaded or imported runs automatically.
+- **Honest status:** I call a feature implemented only when its code exists, and verified only when it is tested.
 
-The architecture, technology choices and initial MVP are still being defined.
+## Technology
 
-## License
+I use Python and PySide6 for the desktop application ([ADR-0002](docs/adr/0002-desktop-ui-pyside6.md)). SQLite is my candidate for local storage.
 
-Project Forge is licensed under the **GNU General Public License v3.0 only (GPL-3.0-only)**.
+## Documentation
 
-You may use, study, modify and redistribute the project under the terms of this license.
+- [Roadmap](ROADMAP.md)
+- [Project charter](PROJECT_CHARTER.md)
+- [Product scope](docs/PRODUCT_SCOPE.md)
+- [General architecture](docs/GENERAL_ARCHITECTURE.md)
+- [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
+- [Knowledge architecture (FDKA)](docs/FDKA_MASTER_ARCHITECTURE.md)
+- [Design system](docs/DESIGN_SYSTEM.md)
 
-See the [LICENSE](LICENSE) file for the complete license text.
+## Contributing and security
 
-## Trademarks
+Please read the [contribution guide](CONTRIBUTING.md) before proposing a change, and the [security policy](SECURITY.md) before reporting a vulnerability.
 
-The Project Forge name, logo and official visual identity are distinct from the project's software license. The GPL license does not grant permission to present unofficial forks or modified distributions as official Project Forge releases.
+## License and trademarks
+
+Project Forge is licensed under [GPL-3.0-only](LICENSE). The license does not permit presenting unofficial forks or modified builds as official Project Forge releases. See my [trademark policy](TRADEMARK_POLICY.md).
