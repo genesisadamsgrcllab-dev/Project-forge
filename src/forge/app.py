@@ -5,17 +5,20 @@ import logging
 import sys
 
 from forge import __version__
-from forge.core.config import load_settings
+from forge.core.config import Settings, load_settings
 from forge.core.errors import ForgeError
 from forge.core.logs import configure_logging
 from forge.core.registry import ModuleRegistry
+from forge.storage.module import StorageModule
 
 log = logging.getLogger("forge.app")
 
 
-def build_registry() -> ModuleRegistry:
+def build_registry(settings: Settings) -> ModuleRegistry:
     """Wire the application's modules. Business modules arrive in later lots."""
-    return ModuleRegistry()
+    registry = ModuleRegistry()
+    registry.register(StorageModule(settings.home))
+    return registry
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -27,7 +30,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         settings = load_settings()
         handler = configure_logging(settings)
-        registry = build_registry()
+        registry = build_registry(settings)
         registry.start()
         log.info("Forge core started")
         registry.stop()
