@@ -8,7 +8,7 @@ Project Forge is my offline-first desktop platform for software engineering, res
 
 ## Status
 
-**Foundation stage.** A minimal application core runs from the command line. There is no desktop interface or user feature yet. See the [development guide](docs/DEVELOPMENT.md).
+**Foundation stage.** A first desktop window lets me create local projects and find them again after restarting. See the [development guide](docs/DEVELOPMENT.md).
 
 ## Planned areas
 

@@ -25,3 +25,7 @@ class PermissionDenied(ForgeError):
 
 class SecretError(ForgeError):
     code = "forge.secret"
+
+
+class ProjectError(ForgeError):
+    code = "forge.project"
