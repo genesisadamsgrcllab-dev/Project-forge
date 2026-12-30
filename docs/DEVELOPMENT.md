@@ -6,7 +6,8 @@ I require Python 3.11 or later, because I use the standard `tomllib` module.
 python -m venv .venv
 # Windows: .venv\Scripts\activate    Linux: source .venv/bin/activate
 python -m pip install -e ".[dev]"
-forge
+forge            # opens the desktop application
+forge --check    # verifies the core without a window
 pytest
 ruff check .
 ```

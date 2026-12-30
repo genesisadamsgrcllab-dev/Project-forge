@@ -9,7 +9,7 @@ description = "Offline-first engineering, research and learning platform"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "GPL-3.0-only" }
-dependencies = ["keyring>=25"]
+dependencies = ["keyring>=25", "PySide6-Essentials>=6.7"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.6"]
